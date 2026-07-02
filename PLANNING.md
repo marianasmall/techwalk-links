@@ -28,6 +28,8 @@ Repo is bare (just initial commit + .gitignore). The actual content/site setup n
 3. Read `techwalk-la-post-event` skill at `~/.claude/skills/techwalk-la-post-event/SKILL.md` for related context
 4. Check Notion for TechWalk LA-tagged pages
 
+<!-- re-entry-cutoff -->
+
 ---
 
 *Starter stub from 2026-05-06 maintenance. Update on next session entry — the repo is mostly empty so this needs the most context refresh.*
